@@ -1,0 +1,136 @@
+<section class="oe_container">
+    <div class="oe_row oe_spaced">
+        <h2 class="oe_slogan" style="color:#0F5C55;">Employee ID Number Validation</h2>
+        <h3 class="oe_slogan">Catch mistyped ID numbers before they reach payroll</h3>
+        <div class="oe_span12">
+            <p class="oe_mt32" style="font-size:16px;">
+                Checks the standard <b>Identification No</b> and <b>SSN No</b> fields on the
+                employee form against the employee's <b>Nationality</b>, for 45 countries.
+                No new fields and no change to the form layout.
+            </p>
+        </div>
+    </div>
+</section>
+
+<section class="oe_container oe_dark">
+    <div class="oe_row oe_spaced">
+        <h3 class="oe_slogan">How it works</h3>
+        <div class="oe_span12">
+            <ul style="font-size:15px; line-height:1.8;">
+                <li>When Nationality is set and a check exists for that country, the number is
+                    validated on save: length, format, check digit and, where the number holds one,
+                    the date of birth.</li>
+                <li>An invalid number is rejected with a message that says what is wrong.</li>
+                <li>Valid numbers are stored without spaces or separators, so duplicates are easy to spot.</li>
+                <li>For any other country, or when Nationality is empty, the number is accepted unchanged.</li>
+                <li>The field shows which kind of number is expected as a placeholder.</li>
+            </ul>
+        </div>
+    </div>
+</section>
+
+<section class="oe_container">
+    <div class="oe_row oe_spaced">
+        <h3 class="oe_slogan">Fills in birthday and gender</h3>
+        <div class="oe_span12">
+            <p style="font-size:15px;">
+                Many national numbers encode the date of birth and gender, for example in
+                South Africa, Sweden, Norway, Poland, Belgium and Mexico. For those countries
+                the employee's Date of Birth and Gender are filled in from the number.
+            </p>
+            <p style="font-size:15px;">
+                A warning appears at the top of the form when another employee already has the same number.
+            </p>
+        </div>
+    </div>
+</section>
+
+<section class="oe_container oe_dark">
+    <div class="oe_row oe_spaced">
+        <h3 class="oe_slogan">Switch it off per country</h3>
+        <div class="oe_span12">
+            <p style="font-size:15px;">
+                If Identification No holds something else for some nationalities, such as a passport
+                number, an administrator can switch off the check for those countries in
+                <b>Employees &gt; Configuration &gt; Settings</b>. The setting is per company.
+            </p>
+        </div>
+    </div>
+</section>
+
+<section class="oe_container">
+    <div class="oe_row oe_spaced">
+        <h3 class="oe_slogan">Supported countries</h3>
+        <div class="oe_span12">
+            <table class="table table-sm table-striped" style="font-size:14px;">
+                <thead>
+                    <tr><th>Nationality</th><th>Field</th><th>Number</th></tr>
+                </thead>
+                <tbody>
+                    <tr><td>Argentina</td><td>Identification No</td><td>DNI (Documento Nacional de Identidad, Argentinian national identity nr.)</td></tr>
+                    <tr><td>Austria</td><td>SSN No</td><td>VNR, SVNR, VSNR (Versicherungsnummer, Austrian social security number)</td></tr>
+                    <tr><td>Belgium</td><td>Identification No</td><td>NN, NISS, RRN (Belgian national number)</td></tr>
+                    <tr><td>Brazil</td><td>Identification No</td><td>CPF (Cadastro de Pessoas Físicas, Brazilian national identifier)</td></tr>
+                    <tr><td>Bulgaria</td><td>Identification No</td><td>EGN (ЕГН, Единен граждански номер, Bulgarian personal identity codes)</td></tr>
+                    <tr><td>Canada</td><td>SSN No</td><td>SIN (Canadian Social Insurance Number)</td></tr>
+                    <tr><td>Chile</td><td>Identification No</td><td>RUT (Rol Único Tributario, Chilean national tax number)</td></tr>
+                    <tr><td>China</td><td>Identification No</td><td>RIC No. (Chinese Resident Identity Card Number)</td></tr>
+                    <tr><td>Costa Rica</td><td>Identification No</td><td>CPF (Cédula de Persona Física, Costa Rica physical person ID number)</td></tr>
+                    <tr><td>Croatia</td><td>Identification No</td><td>OIB (Osobni identifikacijski broj, Croatian identification number)</td></tr>
+                    <tr><td>Cuba</td><td>Identification No</td><td>NI (Número de identidad, Cuban identity card numbers)</td></tr>
+                    <tr><td>Czech Republic</td><td>Identification No</td><td>RČ (Rodné číslo, the Czech birth number)</td></tr>
+                    <tr><td>Denmark</td><td>Identification No</td><td>CPR (personnummer, the Danish citizen number)</td></tr>
+                    <tr><td>Dominican Republic</td><td>Identification No</td><td>Cedula (Dominican Republic national identification number)</td></tr>
+                    <tr><td>Ecuador</td><td>Identification No</td><td>CI (Cédula de identidad, Ecuadorian personal identity code)</td></tr>
+                    <tr><td>Estonia</td><td>Identification No</td><td>Isikukood (Estonian Personal ID number)</td></tr>
+                    <tr><td>Finland</td><td>Identification No</td><td>HETU (Henkilötunnus, Finnish personal identity code)</td></tr>
+                    <tr><td>France</td><td>SSN No</td><td>NIR (French personal identification number)</td></tr>
+                    <tr><td>Greece</td><td>SSN No</td><td>AMKA (Αριθμός Μητρώου Κοινωνικής Ασφάλισης, Greek social security number)</td></tr>
+                    <tr><td>Iceland</td><td>Identification No</td><td>Kennitala (Icelandic personal and organisation identity code)</td></tr>
+                    <tr><td>India</td><td>Identification No</td><td>Aadhaar (Indian personal identity number)</td></tr>
+                    <tr><td>Ireland</td><td>Identification No</td><td>PPS No (Personal Public Service Number, Irish personal number)</td></tr>
+                    <tr><td>Israel</td><td>Identification No</td><td>Identity Number (Mispar Zehut, מספר זהות, Israeli identity number)</td></tr>
+                    <tr><td>Italy</td><td>Identification No</td><td>Codice Fiscale (Italian tax code for individuals)</td></tr>
+                    <tr><td>Lithuania</td><td>Identification No</td><td>Asmens kodas (Lithuanian, personal numbers)</td></tr>
+                    <tr><td>Malaysia</td><td>Identification No</td><td>NRIC No. (Malaysian National Registration Identity Card Number)</td></tr>
+                    <tr><td>Mauritius</td><td>Identification No</td><td>ID number (Mauritian national identifier)</td></tr>
+                    <tr><td>Mexico</td><td>Identification No</td><td>CURP (Clave Única de Registro de Población, Mexican personal ID)</td></tr>
+                    <tr><td>Netherlands</td><td>Identification No</td><td>BSN (Burgerservicenummer, the Dutch citizen identification number)</td></tr>
+                    <tr><td>Norway</td><td>Identification No</td><td>Fødselsnummer (Norwegian birth number, the national identity number)</td></tr>
+                    <tr><td>Pakistan</td><td>Identification No</td><td>CNIC number (Pakistani Computerised National Identity Card number)</td></tr>
+                    <tr><td>Peru</td><td>Identification No</td><td>CUI (Cédula Única de Identidad, Peruvian identity number)</td></tr>
+                    <tr><td>Poland</td><td>Identification No</td><td>PESEL (Polish national identification number)</td></tr>
+                    <tr><td>Portugal</td><td>Identification No</td><td>CC (Número de Cartão de Cidadão, Portuguese Identity number)</td></tr>
+                    <tr><td>Romania</td><td>Identification No</td><td>CNP (Cod Numeric Personal, Romanian Numerical Personal Code)</td></tr>
+                    <tr><td>Slovakia</td><td>Identification No</td><td>RČ (Rodné číslo, the Slovak birth number)</td></tr>
+                    <tr><td>Slovenia</td><td>Identification No</td><td>Enotna matična številka občana (Unique Master Citizen Number)</td></tr>
+                    <tr><td>South Africa</td><td>Identification No</td><td>ID number (South African Identity Document number)</td></tr>
+                    <tr><td>South Korea</td><td>Identification No</td><td>RRN (South Korean resident registration number)</td></tr>
+                    <tr><td>Spain</td><td>Identification No</td><td>DNI (Documento Nacional de Identidad, Spanish personal identity codes)</td></tr>
+                    <tr><td>Sweden</td><td>Identification No</td><td>Personnummer (Swedish personal identity number)</td></tr>
+                    <tr><td>Switzerland</td><td>SSN No</td><td>Swiss social security number (&quot;Sozialversicherungsnummer&quot;)</td></tr>
+                    <tr><td>Thailand</td><td>Identification No</td><td>PIN (Thailand Personal Identification Number)</td></tr>
+                    <tr><td>Turkey</td><td>Identification No</td><td>T.C. Kimlik No. (Turkish personal identification number)</td></tr>
+                    <tr><td>United States</td><td>SSN No</td><td>SSN (U.S. Social Security Number)</td></tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+</section>
+
+<section class="oe_container oe_dark">
+    <div class="oe_row oe_spaced">
+        <h3 class="oe_slogan">Setup</h3>
+        <div class="oe_span12">
+            <p style="font-size:15px;">
+                Install the module. There is nothing to configure. It depends only on the standard
+                <b>Employees</b> app. The checks come from python-stdnum, which Odoo already uses for
+                VAT numbers, so there is nothing extra to install.
+            </p>
+            <p style="font-size:15px;">
+                Free and open source under LGPL-3. Source and issues:
+                <a href="https://github.com/StackJar/odoo-ERP-addons">github.com/StackJar/odoo-ERP-addons</a>
+            </p>
+        </div>
+    </div>
+</section>

@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="res_config_settings_view_form_identification_validation" model="ir.ui.view">
+        <field name="name">res.config.settings.view.form.identification.validation</field>
+        <field name="model">res.config.settings</field>
+        <field name="inherit_id" ref="hr.res_config_settings_view_form"/>
+        <field name="arch" type="xml">
+            <xpath expr="//block[@name='work_organization_setting_container']" position="after">
+                <block title="Identification Numbers" name="hr_identification_validation_container">
+                    <setting id="hr_identification_validation_setting"
+                             company_dependent="1"
+                             string="Check ID numbers by nationality"
+                             help="Identification No and SSN No are checked against the employee's nationality.">
+                        <div class="content-group">
+                            <div class="mt-2">
+                                <span class="o_form_label">Checked nationalities</span>
+                                <field name="hr_identification_supported_country_ids"
+                                       widget="many2many_tags" readonly="1"/>
+                            </div>
+                            <div class="mt-3">
+                                <span class="o_form_label">Don't check these nationalities</span>
+                                <div class="text-muted">
+                                    For example where Identification No holds a passport number instead.
+                                </div>
+                                <field name="hr_identification_skip_country_ids"
+                                       widget="many2many_tags"
+                                       domain="[('id', 'in', hr_identification_supported_country_ids)]"
+                                       options="{'no_create': True}"
+                                       placeholder="All checked"/>
+                            </div>
+                        </div>
+                    </setting>
+                </block>
+            </xpath>
+        </field>
+    </record>
+</odoo>
